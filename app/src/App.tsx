@@ -3,6 +3,7 @@ import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
 import WhatsAppFAB from '@/components/layout/WhatsAppFAB';
 import ScrollToTop from '@/components/layout/ScrollToTop';
+import RouteSeo from '@/components/layout/RouteSeo';
 import CookieConsent from '@/components/layout/CookieConsent';
 import Home from '@/pages/Home';
 import Assortment from '@/pages/Assortment';
@@ -21,6 +22,7 @@ import NotFound from '@/pages/NotFound';
 export default function App() {
   return (
     <>
+      <RouteSeo />
       <ScrollToTop />
       <Navbar />
       <main className="min-h-[calc(100vh-80px)]">
